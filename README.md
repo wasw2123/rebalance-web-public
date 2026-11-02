@@ -1,8 +1,8 @@
+[백엔드 Github 저장소 링크](https://github.com/wasw2123/rebalance-backend-public)
+
 # Rebalance Web
 
 > 목표 비중과 현재 보유 자산의 차이를 한눈에 확인하고, 실행 가능한 매수·매도 가이드를 관리하는 장기 투자자용 웹 클라이언트
-
-[백엔드 공개 저장소](https://github.com/wasw2123/rebalance-backend-public)
 
 ## 프로젝트 개요
 
